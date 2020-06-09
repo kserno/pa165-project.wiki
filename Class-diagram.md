@@ -1,3 +1,5 @@
+# Class diagram
+
 5 different entities
 
 ## User
